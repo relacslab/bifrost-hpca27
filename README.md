@@ -1,5 +1,7 @@
 # Bifrost-HPCA27
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24816648.svg)](https://doi.org/10.5281/zenodo.24816648)
+
 This repository contains the [Virtuoso](https://github.com/CMU-SAFARI/Virtuoso)-based simulation infrastructure for **Bifrost** proposed in the paper:
 
 > **Bifrost: Improving Translation Reach across Cache Hierarchy with In-Place Table Entry Coalescing**  
@@ -156,6 +158,19 @@ $ python3 plot.py fig16_prior_works fig17_fragmentation
 + Hyokeun Lee (hyokeun.lee.phd@gmail.com)
 
 ## Citation
+The paper:
 ```
 TBD
+```
+The artifact is archived on Zenodo ([10.5281/zenodo.24816648](https://doi.org/10.5281/zenodo.24816648)):
+```
+@software{bifrost-hpca27-artifact,
+  author    = {Oh, Seonmu and Chwa, Hoon Sung and Lee, Hyokeun},
+  title     = {[Artifact Evaluation] Bifrost: Improving Translation Reach across Cache Hierarchy with In-Place Table Entry Coalescing},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {v1.0},
+  doi       = {10.5281/zenodo.24816648},
+  url       = {https://doi.org/10.5281/zenodo.24816648}
+}
 ```
